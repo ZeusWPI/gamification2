@@ -1,8 +1,8 @@
-<th class="has-text-right">
+<th class="<%= value == 'name' ? 'has-text-left' : 'has-text-right' %>">
     <%= link_to url_for(order_by: value), class: "icon-text is-align-items-center has-text-link" do %>
         <% if @sort_column == value %>
             <span class="icon">
-                <%= image_tag('bars-arrow-down.svg', class: "image is-16x16") %>
+                <%= image_tag(value == 'name' ? 'bars-arrow-up.svg' : 'bars-arrow-down.svg', class: "image is-16x16") %>
             </span>
         <% end %>
         <span>
