@@ -2,7 +2,7 @@
     <thead>
         <tr>
             <th></th>
-            <th>Repo</th>
+            <%= render "sortable_header", { name: "Repo", value: "name" } %>
             <%= render "sortable_header", { name: "Score", value: "score" } %>
             <%= render "sortable_header", { name: "Commits", value: "commit_count" } %>
             <%= render "sortable_header", { name: "Additions", value: "additions" } %>
